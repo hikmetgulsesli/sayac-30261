@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-container": "#5b0017",
+                        "primary-fixed": "#ffdadb",
+                        "on-secondary-fixed-variant": "#3b4665",
+                        "on-surface": "#e2e0fc",
+                        "on-tertiary": "#003921",
+                        "secondary": "#bbc5eb",
+                        "surface": "#111125",
+                        "inverse-primary": "#b71d3f",
+                        "on-primary": "#67001c",
+                        "secondary-fixed": "#dae1ff",
+                        "surface-container-high": "#28283d",
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#e2bebf",
+                        "surface-container-low": "#1a1a2e",
+                        "on-error": "#690005",
+                        "on-secondary-fixed": "#0f1a37",
+                        "inverse-surface": "#e2e0fc",
+                        "surface-container-highest": "#333348",
+                        "surface-container": "#1e1e32",
+                        "secondary-container": "#3b4665",
+                        "on-tertiary-fixed-variant": "#005232",
+                        "on-primary-fixed": "#40000e",
+                        "surface-tint": "#ffb2b7",
+                        "surface-variant": "#333348",
+                        "outline-variant": "#5a4042",
+                        "primary-container": "#fc536d",
+                        "tertiary-fixed": "#84f9ba",
+                        "primary": "#ffb2b7",
+                        "surface-container-lowest": "#0c0c1f",
+                        "inverse-on-surface": "#2f2e43",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#111125",
+                        "tertiary-container": "#25a46d",
+                        "tertiary": "#67dc9f",
+                        "on-tertiary-fixed": "#002111",
+                        "on-primary-fixed-variant": "#91002b",
+                        "on-secondary-container": "#aab4d9",
+                        "surface-bright": "#37374d",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#67dc9f",
+                        "on-secondary": "#252f4d",
+                        "background": "#111125",
+                        "outline": "#a9898a",
+                        "secondary-fixed-dim": "#bbc5eb",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "on-background": "#e2e0fc",
+                        "on-tertiary-container": "#00311c"
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                        lg: "2rem",
+                        xl: "3rem",
+                        full: "9999px"
+                    },
+                    spacing: {},
+                    fontFamily: {
+                        headline: ["Space Grotesk", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                        label: ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .spring-transition { transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1); }
+        .bg-glass { background: rgba(51, 51, 72, 0.6); backdrop-filter: blur(24px); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen overflow-hidden flex flex-col md:flex-row relative">
+<!-- TopAppBar (Web & Mobile Hybrid) -->
+<header class="bg-[#111125] dark:bg-[#111125] font-['Space_Grotesk'] font-bold tracking-tight text-rose-200 dark:text-rose-200 docked full-width top-0 bg-[#28283d] flat no-shadows flex justify-between items-center px-6 py-4 w-full z-50 md:hidden absolute">
+<div class="text-2xl font-bold text-rose-200 tracking-tighter">Sayaç</div>
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined hover:bg-[#28283d] transition-colors cursor-pointer p-2 rounded-full active:scale-95 duration-150" data-icon="dark_mode" data-weight="fill" style="font-variation-settings: 'FILL' 1;">dark_mode</span>
+<span class="material-symbols-outlined hover:bg-[#28283d] transition-colors cursor-pointer p-2 rounded-full active:scale-95 duration-150" data-icon="history" data-weight="fill" style="font-variation-settings: 'FILL' 1;">history</span>
+</div>
+</header>
+<!-- SideNavBar (Web Only) -->
+<nav class="hidden md:flex bg-[#111125]/80 backdrop-blur-xl text-rose-200 dark:text-rose-200 font-['Space_Grotesk'] uppercase tracking-widest text-xs rounded-l-[3rem] right-0 h-full w-80 fixed shadow-[0_0_64px_rgba(226,224,252,0.06)] flex-col p-8 z-40 bg-[#28283d] transition-all cubic-bezier(0.34, 1.56, 0.64, 1)">
+<div class="mb-12 text-rose-200 font-bold text-3xl tracking-tighter normal-case">Sayaç</div>
+<div class="flex flex-col gap-6 flex-grow mt-8">
+<a class="flex items-center gap-4 bg-rose-200 text-[#111125] rounded-full px-4 py-2 font-bold hover:bg-[#28283d]/50 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="home" data-weight="fill" style="font-variation-settings: 'FILL' 1;">home</span>
+                Ana Sayfa
+            </a>
+<a class="flex items-center gap-4 text-slate-400 hover:text-rose-100 px-4 py-2 hover:bg-[#28283d]/50 rounded-full transition-colors active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="settings" data-weight="fill" style="font-variation-settings: 'FILL' 1;">settings</span>
+                Ayarlar
+            </a>
+<a class="flex items-center gap-4 text-slate-400 hover:text-rose-100 px-4 py-2 hover:bg-[#28283d]/50 rounded-full transition-colors active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="help" data-weight="fill" style="font-variation-settings: 'FILL' 1;">help</span>
+                Yardım
+            </a>
+</div>
+<div class="mt-auto bg-surface-container-high rounded-3xl p-6 relative overflow-hidden group hover:bg-surface-container-highest transition-colors cursor-pointer">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex items-center gap-4 mb-4">
+<img alt="Kullanıcı Profili" class="w-12 h-12 rounded-full object-cover ring-2 ring-primary-container" data-alt="close-up portrait of a young woman with natural makeup looking directly at camera, soft lighting, dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDua4mI7Of0wV-h_PQskSQ06hUo8dqydxHBUTykCbHccqjWWraHoREoG7O58aO-kBcaYkB2qfKcCkUOXaic3YSkhEwcrqMChegPc4v-WZqrJSLhGrsXzkhivY9Oh7Lu3rlRJeFkeC0HfLqRrS8AONC83Lz0_R5ZkpBlAO4gM7f9XFl6a7nWKGUFb9iiW7zf4G_HplamOO3JTTkPCgqijYxXtSrnHM7OMWO036XTQMRlDMwfaQHnRGMvCClJxn0UECMs_TRkIqeqUXp"/>
+<div>
+<div class="font-headline font-bold text-on-surface normal-case text-base">Geçmiş</div>
+<div class="text-on-surface-variant text-xs">Son İşlemler</div>
+</div>
+</div>
+<button class="w-full text-center py-3 bg-surface-container rounded-full text-primary font-headline text-sm hover:bg-primary-container hover:text-on-primary-container transition-colors mt-2 active:scale-95 spring-transition border border-outline-variant/15">Verileri Temizle</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center pt-20 md:pt-0 pb-24 md:pr-80 relative w-full px-6">
+<!-- Ambient Decorative Glows -->
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary-container rounded-full mix-blend-screen filter blur-[120px] opacity-20 pointer-events-none"></div>
+<div class="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-surface-tint rounded-full mix-blend-screen filter blur-[150px] opacity-10 pointer-events-none"></div>
+<!-- The Hero Counter -->
+<div class="relative z-10 flex flex-col items-center justify-center w-full max-w-lg mb-16">
+<!-- Quick Interaction Chips -->
+<div class="flex gap-4 mb-12">
+<button class="bg-surface-container-high text-on-surface-variant font-headline font-bold px-6 py-3 rounded-full hover:bg-surface-container-highest hover:text-primary active:scale-95 spring-transition shadow-[0_0_64px_rgba(226,224,252,0.06)]">-1</button>
+<button class="bg-surface-container-high text-on-surface-variant font-headline font-bold px-6 py-3 rounded-full hover:bg-surface-container-highest hover:text-primary active:scale-95 spring-transition shadow-[0_0_64px_rgba(226,224,252,0.06)]">+5</button>
+<button class="bg-surface-container-high text-on-surface-variant font-headline font-bold px-6 py-3 rounded-full hover:bg-surface-container-highest hover:text-primary active:scale-95 spring-transition shadow-[0_0_64px_rgba(226,224,252,0.06)]">+10</button>
+</div>
+<!-- Main Counter Value Container -->
+<div class="bg-surface-container-highest rounded-[4rem] p-16 w-full flex items-center justify-center shadow-[0_0_64px_rgba(226,224,252,0.06)] border border-outline-variant/15 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-variant/20 to-transparent pointer-events-none"></div>
+<h1 class="font-headline font-bold text-9xl tracking-tighter text-on-surface leading-none select-none spring-transition">
+                    1,204
+                </h1>
+</div>
+<!-- Primary Action Button -->
+<button class="mt-12 bg-gradient-to-br from-primary to-primary-container text-on-primary-container font-headline font-bold text-2xl px-16 py-8 rounded-[3rem] w-full max-w-sm hover:brightness-110 active:scale-95 spring-transition shadow-[0_0_64px_rgba(252,83,109,0.2)] flex items-center justify-center gap-4 group">
+<span class="material-symbols-outlined text-4xl group-hover:rotate-180 transition-transform duration-500 ease-in-out" data-icon="add" data-weight="fill">add</span>
+                Arttır
+            </button>
+</div>
+</main>
+</body></html>

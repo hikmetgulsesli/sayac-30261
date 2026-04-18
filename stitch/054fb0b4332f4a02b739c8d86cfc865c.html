@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#5b0017",
+                      "primary-fixed": "#ffdadb",
+                      "on-secondary-fixed-variant": "#3b4665",
+                      "on-surface": "#e2e0fc",
+                      "on-tertiary": "#003921",
+                      "secondary": "#bbc5eb",
+                      "surface": "#111125",
+                      "inverse-primary": "#b71d3f",
+                      "on-primary": "#67001c",
+                      "secondary-fixed": "#dae1ff",
+                      "surface-container-high": "#28283d",
+                      "error-container": "#93000a",
+                      "on-surface-variant": "#e2bebf",
+                      "surface-container-low": "#1a1a2e",
+                      "on-error": "#690005",
+                      "on-secondary-fixed": "#0f1a37",
+                      "inverse-surface": "#e2e0fc",
+                      "surface-container-highest": "#333348",
+                      "surface-container": "#1e1e32",
+                      "secondary-container": "#3b4665",
+                      "on-tertiary-fixed-variant": "#005232",
+                      "on-primary-fixed": "#40000e",
+                      "surface-tint": "#ffb2b7",
+                      "surface-variant": "#333348",
+                      "outline-variant": "#5a4042",
+                      "primary-container": "#fc536d",
+                      "tertiary-fixed": "#84f9ba",
+                      "primary": "#ffb2b7",
+                      "surface-container-lowest": "#0c0c1f",
+                      "inverse-on-surface": "#2f2e43",
+                      "error": "#ffb4ab",
+                      "surface-dim": "#111125",
+                      "tertiary-container": "#25a46d",
+                      "tertiary": "#67dc9f",
+                      "on-tertiary-fixed": "#002111",
+                      "on-primary-fixed-variant": "#91002b",
+                      "on-secondary-container": "#aab4d9",
+                      "surface-bright": "#37374d",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#67dc9f",
+                      "on-secondary": "#252f4d",
+                      "background": "#111125",
+                      "outline": "#a9898a",
+                      "secondary-fixed-dim": "#bbc5eb",
+                      "primary-fixed-dim": "#ffb2b7",
+                      "on-background": "#e2e0fc",
+                      "on-tertiary-container": "#00311c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Space Grotesk"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Inter"
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        h1, h2, h3, h4, h5, h6, .font-headline {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen bg-surface w-full max-w-[400px] mx-auto relative overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-[#111125] dark:bg-[#111125] font-['Space_Grotesk'] font-bold tracking-tight docked full-width top-0 bg-[#28283d] flat no-shadows flex justify-between items-center px-6 py-4 w-full z-50 relative">
+<div class="text-2xl font-bold text-rose-200 tracking-tighter text-rose-200 dark:text-rose-200">Sayaç</div>
+<div class="flex items-center gap-4 text-slate-400">
+<button class="hover:bg-[#28283d] transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+<button class="hover:bg-[#28283d] transition-colors p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">history</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col px-6 py-8 relative z-10 w-full overflow-y-auto">
+<!-- Hero Counter Section -->
+<section class="flex flex-col items-center justify-center flex-grow w-full relative min-h-[353px]">
+<!-- Decorative Background Element -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-20">
+<div class="w-64 h-64 rounded-full bg-gradient-to-br from-primary to-primary-container blur-3xl"></div>
+</div>
+<!-- The Hero Counter -->
+<div class="relative z-10 flex flex-col items-center w-full max-w-[280px]">
+<div class="bg-surface-container-highest rounded-[4rem] p-8 w-full aspect-square flex flex-col items-center justify-center shadow-[0_32px_64px_rgba(226,224,252,0.06)] relative overflow-hidden">
+<!-- Subtle Inner Glow -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-8 bg-primary/10 blur-xl rounded-full"></div>
+<span class="font-headline text-8xl font-bold text-primary tracking-tighter leading-none" style="transform: scale(1.1);">42</span>
+<span class="font-body text-sm text-secondary mt-4 font-medium uppercase tracking-widest">Mevcut Değer</span>
+</div>
+</div>
+</section>
+<!-- Interaction Area (Vertical Stack for Mobile) -->
+<section class="flex flex-col gap-6 mt-8 w-full z-10">
+<!-- Quick Chips (Horizontal Scrollable or Wrap) -->
+<div class="flex flex-wrap gap-3 justify-center">
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-3 rounded-xl font-headline font-bold text-lg flex items-center gap-2 border-[0.5px] border-outline-variant/15 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">remove</span> 1
+                </button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-3 rounded-xl font-headline font-bold text-lg flex items-center gap-2 border-[0.5px] border-outline-variant/15 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span> 5
+                </button>
+<button class="bg-surface-container-high text-on-surface-variant px-5 py-3 rounded-xl font-headline font-bold text-lg flex items-center gap-2 border-[0.5px] border-outline-variant/15 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm">add</span> 10
+                </button>
+</div>
+<!-- Primary Action Vertical Stack -->
+<div class="flex flex-col gap-4 w-full mt-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-container w-full py-6 rounded-xl font-headline font-bold text-2xl flex items-center justify-center gap-3 shadow-[0_16px_32px_rgba(252,83,109,0.2)] active:scale-95 transition-transform" style="transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+                    Artır
+                </button>
+<button class="bg-surface-container w-full py-5 rounded-xl font-headline font-bold text-xl text-on-surface flex items-center justify-center gap-3 border border-outline-variant/15 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">restart_alt</span>
+                    Sıfırla
+                </button>
+</div>
+</section>
+</main>
+<!-- SideNavBar (Hidden on very small screens, acting as a slide-out drawer mentally) -->
+<!-- Note: In a 320px responsive view, a fixed sidebar is usually hidden behind a hamburger, but requested to render based on JSON. Rendering as a hidden overlay for demonstration of structure -->
+<nav class="bg-[#111125]/80 backdrop-blur-xl rounded-l-[3rem] right-0 h-full w-80 fixed shadow-[0_0_64px_rgba(226,224,252,0.06)] flex flex-col h-full p-8 z-[100] translate-x-full transition-all duration-300" style="transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1);">
+<!-- Drawer Handle indicator -->
+<div class="w-12 h-1.5 bg-surface-bright rounded-full mx-auto mb-8 opacity-50"></div>
+<div class="flex items-center gap-4 mb-10">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border border-outline-variant/15">
+<span class="material-symbols-outlined text-secondary">person</span>
+</div>
+<div>
+<h2 class="font-['Space_Grotesk'] text-rose-200 font-bold text-xl">Geçmiş</h2>
+<p class="font-['Space_Grotesk'] uppercase tracking-widest text-xs text-slate-400">Son İşlemler</p>
+</div>
+</div>
+<ul class="flex flex-col gap-2 flex-grow">
+<li>
+<a class="bg-rose-200 text-[#111125] rounded-full px-4 py-2 font-bold font-['Space_Grotesk'] uppercase tracking-widest text-xs flex items-center gap-3 w-full hover:bg-[#28283d]/50 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+                    Ana Sayfa
+                </a>
+</li>
+<li>
+<a class="text-slate-400 hover:text-rose-100 rounded-full px-4 py-3 font-['Space_Grotesk'] uppercase tracking-widest text-xs flex items-center gap-3 w-full hover:bg-[#28283d]/50 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+                    Ayarlar
+                </a>
+</li>
+<li>
+<a class="text-slate-400 hover:text-rose-100 rounded-full px-4 py-3 font-['Space_Grotesk'] uppercase tracking-widest text-xs flex items-center gap-3 w-full hover:bg-[#28283d]/50 transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+                    Yardım
+                </a>
+</li>
+</ul>
+<button class="mt-auto bg-surface-container-high text-error py-4 rounded-xl font-headline font-bold flex items-center justify-center gap-2 border border-outline-variant/15 hover:bg-error/10 transition-colors">
+<span class="material-symbols-outlined">delete</span>
+            Verileri Temizle
+        </button>
+</nav>
+</body></html>

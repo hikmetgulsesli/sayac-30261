@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç - Geçmiş</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-container": "#5b0017",
+                        "primary-fixed": "#ffdadb",
+                        "on-secondary-fixed-variant": "#3b4665",
+                        "on-surface": "#e2e0fc",
+                        "on-tertiary": "#003921",
+                        "secondary": "#bbc5eb",
+                        "surface": "#111125",
+                        "inverse-primary": "#b71d3f",
+                        "on-primary": "#67001c",
+                        "secondary-fixed": "#dae1ff",
+                        "surface-container-high": "#28283d",
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#e2bebf",
+                        "surface-container-low": "#1a1a2e",
+                        "on-error": "#690005",
+                        "on-secondary-fixed": "#0f1a37",
+                        "inverse-surface": "#e2e0fc",
+                        "surface-container-highest": "#333348",
+                        "surface-container": "#1e1e32",
+                        "secondary-container": "#3b4665",
+                        "on-tertiary-fixed-variant": "#005232",
+                        "on-primary-fixed": "#40000e",
+                        "surface-tint": "#ffb2b7",
+                        "surface-variant": "#333348",
+                        "outline-variant": "#5a4042",
+                        "primary-container": "#fc536d",
+                        "tertiary-fixed": "#84f9ba",
+                        "primary": "#ffb2b7",
+                        "surface-container-lowest": "#0c0c1f",
+                        "inverse-on-surface": "#2f2e43",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#111125",
+                        "tertiary-container": "#25a46d",
+                        "tertiary": "#67dc9f",
+                        "on-tertiary-fixed": "#002111",
+                        "on-primary-fixed-variant": "#91002b",
+                        "on-secondary-container": "#aab4d9",
+                        "surface-bright": "#37374d",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#67dc9f",
+                        "on-secondary": "#252f4d",
+                        "background": "#111125",
+                        "outline": "#a9898a",
+                        "secondary-fixed-dim": "#bbc5eb",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "on-background": "#e2e0fc",
+                        "on-tertiary-container": "#00311c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-headline {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface h-screen flex flex-col relative overflow-hidden">
+<!-- TopAppBar -->
+<header class="bg-[#111125] dark:bg-[#111125] text-rose-200 dark:text-rose-200 font-['Space_Grotesk'] font-bold tracking-tight docked full-width top-0 bg-[#28283d] flat no-shadows flex justify-between items-center px-6 py-4 w-full z-10 opacity-40 transition-opacity">
+<div class="text-2xl font-bold text-rose-200 tracking-tighter">Sayaç</div>
+<div class="flex gap-4 items-center">
+<button class="hover:bg-[#28283d] transition-colors p-2 rounded-full text-slate-400">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+<button class="hover:bg-[#28283d] transition-colors p-2 rounded-full text-rose-200">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+</div>
+</header>
+<!-- Main Content (Dimmed) -->
+<main class="flex-1 flex flex-col items-center justify-center p-8 z-0 opacity-20 scale-95 transition-all duration-500 ease-[cubic-bezier(0.34,1.56,0.64,1)]">
+<div class="text-center mb-16">
+<h2 class="font-headline text-on-surface-variant text-xl tracking-widest uppercase mb-4">Mevcut Değer</h2>
+<!-- Hero Counter -->
+<div class="bg-surface-container-highest rounded-xl p-12 inline-block relative shadow-[0_0_64px_rgba(226,224,252,0.06)] border border-outline-variant/15">
+<span class="font-headline font-bold text-[8rem] leading-none text-primary bg-clip-text text-transparent bg-gradient-to-br from-primary to-primary-container block tracking-tighter">
+                    42
+                </span>
+</div>
+</div>
+<!-- Controls -->
+<div class="flex items-center gap-6">
+<button class="bg-surface-container-high text-on-surface-variant font-headline text-2xl w-16 h-16 rounded-full flex items-center justify-center hover:bg-surface-container transition-colors">
+                -
+            </button>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary-container font-headline font-bold text-4xl w-32 h-32 rounded-xl flex items-center justify-center shadow-[0_0_40px_rgba(255,178,183,0.2)] hover:scale-95 transition-transform duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)]">
+                +
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant font-headline text-2xl w-16 h-16 rounded-full flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">refresh</span>
+</button>
+</div>
+<!-- Quick Chips -->
+<div class="flex gap-4 mt-12">
+<button class="bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-label text-sm hover:bg-surface-container transition-colors">
+                +5
+            </button>
+<button class="bg-surface-container-high text-on-surface-variant px-6 py-3 rounded-full font-label text-sm hover:bg-surface-container transition-colors">
+                +10
+            </button>
+</div>
+</main>
+<!-- SideNavBar (History Panel) -->
+<aside class="bg-[#111125]/80 backdrop-blur-xl text-rose-200 dark:text-rose-200 font-['Space_Grotesk'] uppercase tracking-widest text-xs rounded-l-[3rem] right-0 h-full w-80 fixed shadow-[0_0_64px_rgba(226,224,252,0.06)] transition-all cubic-bezier(0.34, 1.56, 0.64, 1) flex flex-col p-8 z-50 border-l border-outline-variant/15 translate-x-0">
+<!-- Header -->
+<div class="mb-10 mt-6 flex items-center justify-between">
+<div>
+<h2 class="text-rose-200 font-bold text-2xl tracking-tighter normal-case">Geçmiş</h2>
+<p class="text-slate-400 font-body text-xs mt-1 normal-case tracking-normal">Son İşlemler</p>
+</div>
+<button class="text-slate-400 hover:text-rose-100 transition-colors p-2">
+<span class="material-symbols-outlined text-xl" data-icon="close">close</span>
+</button>
+</div>
+<!-- History List -->
+<div class="flex-1 overflow-y-auto space-y-4 pr-2 custom-scrollbar">
+<!-- Entry 1 -->
+<div class="bg-surface-container-low rounded-lg p-5 flex justify-between items-center normal-case tracking-normal border border-outline-variant/15">
+<div>
+<div class="font-headline text-lg font-bold text-on-surface mb-1">Değer: 42</div>
+<div class="font-label text-xs text-secondary">18.04.2026 22:30</div>
+</div>
+<div class="bg-surface-container-highest text-tertiary w-8 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<!-- Entry 2 -->
+<div class="bg-surface-container-low rounded-lg p-5 flex justify-between items-center normal-case tracking-normal border border-outline-variant/15">
+<div>
+<div class="font-headline text-lg font-bold text-on-surface mb-1">Değer: 41</div>
+<div class="font-label text-xs text-secondary">18.04.2026 22:28</div>
+</div>
+<div class="bg-surface-container-highest text-tertiary w-8 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<!-- Entry 3 -->
+<div class="bg-surface-container-low rounded-lg p-5 flex justify-between items-center normal-case tracking-normal border border-outline-variant/15">
+<div>
+<div class="font-headline text-lg font-bold text-on-surface mb-1">Değer: 40</div>
+<div class="font-label text-xs text-secondary">18.04.2026 22:15</div>
+</div>
+<div class="bg-surface-container-highest text-tertiary w-8 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<!-- Entry 4 -->
+<div class="bg-surface-container-low rounded-lg p-5 flex justify-between items-center normal-case tracking-normal border border-outline-variant/15">
+<div>
+<div class="font-headline text-lg font-bold text-on-surface mb-1">Değer: 30</div>
+<div class="font-label text-xs text-secondary">18.04.2026 21:00</div>
+</div>
+<div class="bg-surface-container-highest text-primary w-8 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+<!-- Entry 5 -->
+<div class="bg-surface-container-low rounded-lg p-5 flex justify-between items-center normal-case tracking-normal border border-outline-variant/15">
+<div>
+<div class="font-headline text-lg font-bold text-on-surface mb-1">Değer: 25</div>
+<div class="font-label text-xs text-secondary">17.04.2026 14:45</div>
+</div>
+<div class="bg-surface-container-highest text-tertiary w-8 h-8 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">add</span>
+</div>
+</div>
+</div>
+<!-- Footer CTA -->
+<div class="pt-8 mt-auto border-t border-outline-variant/15">
+<button class="w-full bg-surface-container-high hover:bg-[#28283d]/50 text-error font-headline font-bold py-4 rounded-xl transition-colors tracking-widest uppercase text-sm border border-outline-variant/15 shadow-[0_0_20px_rgba(255,180,171,0.05)] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+                Geçmişi Temizle
+            </button>
+</div>
+</aside>
+<!-- Overlay to catch clicks outside -->
+<div class="fixed inset-0 bg-surface-lowest/50 backdrop-blur-[2px] z-40"></div>
+</body></html>
